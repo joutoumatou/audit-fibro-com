@@ -1,0 +1,12 @@
+[build]
+command = "echo 'Aucun build nécessaire pour ce site statique'"
+publish = "."
+
+[[redirects]]
+from = "/*"
+to = "/index.html"
+status = 200
+
+[dev]
+command = "python -m http.server 8000"
+port = 8000

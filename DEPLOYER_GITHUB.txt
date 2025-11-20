@@ -1,0 +1,164 @@
+🚀 DÉPLOIEMENT SUR GITHUB EN 5 MINUTES
+======================================
+
+⚡ ÉTAPE 1: Créer un compte GitHub (2 min)
+──────────────────────────────────────────
+
+1. Allez sur: https://github.com/signup
+2. Entrez votre email
+3. Créez un mot de passe
+4. Choisissez un nom d'utilisateur
+5. Cliquez "Create account"
+6. Confirmez votre email (regardez vos mails)
+
+✅ Compte GitHub créé!
+
+──────────────────────────────────────────
+
+⚡ ÉTAPE 2: Créer un nouveau Repository (2 min)
+──────────────────────────────────────────
+
+1. Connectez-vous à GitHub
+2. Cliquez l'icône "+" en haut à droite
+3. Cliquez "New repository"
+
+4. Remplissez:
+   Repository name: audit-fibro-com
+   Description: Audit communication interne
+   Visibility: ⭕ PUBLIC
+   ✅ Initialize with README
+
+5. Cliquez "Create repository"
+
+✅ Repository créé!
+
+──────────────────────────────────────────
+
+⚡ ÉTAPE 3: Uploader les fichiers (1 min)
+──────────────────────────────────────────
+
+1. Dans votre repo, cliquez "Add file"
+2. Cliquez "Upload files"
+
+3. Uploadez ces fichiers:
+   ✓ index.html
+   ✓ .gitignore
+   ✓ netlify.toml
+   ✓ vercel.json
+   ✓ README.md
+
+4. Message de commit: "Initial commit"
+5. Cliquez "Commit changes"
+
+✅ Fichiers uploadés!
+
+──────────────────────────────────────────
+
+⚡ ÉTAPE 4: Activer GitHub Pages (1 min)
+──────────────────────────────────────────
+
+1. Allez dans votre repo
+2. Cliquez "Settings" (engrenage)
+3. Menu de gauche: cliquez "Pages"
+
+4. Sous "Source":
+   Branch: main
+   Folder: / (root)
+
+5. Cliquez "Save"
+
+✅ Pages activée!
+
+──────────────────────────────────────────
+
+⚡ ÉTAPE 5: Attendre 1-2 minutes ⏳
+──────────────────────────────────────────
+
+GitHub configure votre site...
+Attendez 1-2 minutes max.
+
+✅ Site LIVE!
+
+──────────────────────────────────────────
+
+✨ VOTRE SITE EST EN LIGNE! ✨
+──────────────────────────────────────────
+
+Vous pouvez y accéder à:
+
+https://username.github.io/audit-fibro-com/
+
+EXEMPLE:
+Si votre username est "godwin-fibro"
+https://godwin-fibro.github.io/audit-fibro-com/
+
+──────────────────────────────────────────
+
+📱 TESTER LE FORMULAIRE
+──────────────────────────────────────────
+
+1. Ouvrez le lien dans votre navigateur
+2. Remplissez le formulaire
+3. Cliquez "Envoyer"
+4. Les données vont dans Supabase ✅
+
+──────────────────────────────────────────
+
+📤 PARTAGER AVEC VOS COLLÈGUES
+──────────────────────────────────────────
+
+Envoyez-leur ce lien:
+
+https://username.github.io/audit-fibro-com/
+
+Ils peuvent remplir directement
+sans installer quoi que ce soit!
+
+──────────────────────────────────────────
+
+📊 VOIR LES DONNÉES COLLECTÉES
+──────────────────────────────────────────
+
+1. Allez sur: https://app.supabase.com
+2. Connectez-vous
+3. Sélectionnez votre projet
+4. Cliquez "audit_communication"
+5. Voyez toutes les réponses + emails!
+
+──────────────────────────────────────────
+
+🎉 TERMINÉ! 🎉
+
+Votre formulaire d'audit est:
+  ✅ EN LIGNE (GitHub Pages)
+  ✅ SÉCURISÉ (HTTPS + SSL)
+  ✅ GRATUIT (pas de frais)
+  ✅ OPÉRATIONNEL (prêt à collecter)
+
+Les emails de vos collègues sont
+automatiquement capturés! 📧
+
+══════════════════════════════════════════
+
+⚠️ SI VOUS ÊTES BLOQUÉ:
+
+1. Page blanche?
+   → Attendez 5 minutes
+   → Actualisez (Ctrl+F5)
+
+2. Lien ne fonctionne pas?
+   → Vérifiez Settings > Pages
+   → Vérifiez que c'est "Public"
+
+3. Formulaire ne sauvegarde pas?
+   → Allez sur https://app.supabase.com
+   → Vérifiez que la table existe
+   → F12 pour voir les erreurs
+
+══════════════════════════════════════════
+
+Questions? Consultez:
+  → GUIDE_DEPLOIEMENT.md
+  → 0_LIRE_MOI.txt
+
+Bon déploiement! 🚀

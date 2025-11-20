@@ -1,0 +1,81 @@
+💼 FICHIERS POUR GITHUB PAGES
+==============================
+
+✅ À UPLOADER SUR GITHUB:
+
+📌 FICHIERS ESSENTIELS:
+   └─ index.html          ← Votre formulaire (renommé)
+   └─ .gitignore          ← Fichiers à ignorer
+   └─ netlify.toml        ← Config (optionnel)
+   └─ vercel.json         ← Config (optionnel)
+   └─ README.md           ← Description du projet
+
+📌 DOCUMENTATION:
+   └─ GUIDE_DEPLOIEMENT.md    ← À LIRE EN PREMIER!
+   └─ START_HERE.txt          ← Instructions rapides
+
+📌 SQL/DATABASE:
+   └─ SQL_UPDATE.sql      ← À exécuter dans Supabase
+   └─ SQL_MIGRATION.sql   ← Migrations
+
+==============================
+❌ À NE PAS UPLOADER:
+
+   ✗ Nouveau document texte.HTML  (ancien fichier)
+   ✗ test_visibilite.html        (fichier de test)
+   ✗ server.py                   (serveur local)
+   ✗ HEBERGEMENT_GRATUIT.txt     (documentation locale)
+
+==============================
+🚀 RÉSUMÉ DE L'UPLOAD
+==============================
+
+1. Créer repo: "audit-fibro-com"
+
+2. Uploader ces 5 fichiers OBLIGATOIRES:
+   ✓ index.html
+   ✓ .gitignore
+   ✓ netlify.toml
+   ✓ vercel.json
+   ✓ README.md
+
+3. Optionnel (mais recommandé):
+   + GUIDE_DEPLOIEMENT.md
+   + START_HERE.txt
+   + SQL_UPDATE.sql
+   + SQL_MIGRATION.sql
+
+4. Activer Pages:
+   Settings > Pages > main branch > Save
+
+5. Site EN LIGNE en 1-2 minutes!
+   → https://username.github.io/audit-fibro-com/
+
+==============================
+💾 SAUVEGARDE LOCALE
+==============================
+
+Gardez ce dossier pour:
+✓ Mises à jour futures
+✓ Backups
+✓ Versions locales
+✓ Tests avant déploiement
+
+==============================
+🎯 CHECKLIST FINALE
+==============================
+
+□ index.html créé ✓
+□ .gitignore créé ✓
+□ netlify.toml créé ✓
+□ vercel.json créé ✓
+□ README.md mis à jour ✓
+□ GUIDE_DEPLOIEMENT.md créé ✓
+□ START_HERE.txt créé ✓
+□ Supabase configuré ✓
+□ Prêt pour GitHub! ✓
+
+==============================
+👉 COMMENCEZ PAR LIRE:
+   GUIDE_DEPLOIEMENT.md
+==============================

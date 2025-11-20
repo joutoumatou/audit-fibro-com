@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Test Visibilité Sections</title>
+    <style>
+        body { font-family: Arial; padding: 20px; }
+        .test-section { margin: 20px 0; padding: 15px; border: 1px solid #ccc; }
+        .visible { background: #e8f5e9; }
+        .hidden { background: #ffebee; opacity: 0.5; }
+        label { margin-right: 10px; }
+        input { margin-right: 5px; }
+    </style>
+</head>
+<body>
+    <h1>Test de Visibilité des Sections</h1>
+    
+    <div class="test-section">
+        <h3>Q0 : Sélectionnez votre rôle</h3>
+        <label>
+            <input type="radio" name="q0_fonction" value="Direction/Administration"> Direction / Administration
+        </label>
+        <label>
+            <input type="radio" name="q0_fonction" value="Technicien/Ouvrier"> Technicien / Ouvrier
+        </label>
+    </div>
+
+    <div class="test-section">
+        <h3>Sections Visibles/Masquées</h3>
+        <div id="section-1" class="visible">
+            <strong>SECTION 1 :</strong> L'accès à l'information (toujours visible)
+        </div>
+        <div id="section-2" class="visible">
+            <strong>SECTION 2 :</strong> La Direction et la Stratégie (visible Direction/Admin, masqué Tech/Ouvrier)
+        </div>
+        <div id="section-3" class="visible">
+            <strong>SECTION 3 :</strong> Votre Manager et votre Équipe (toujours visible)
+        </div>
+        <div id="section-4" class="visible">
+            <strong>SECTION 4 :</strong> Écoute et Collaboration (toujours visible)
+        </div>
+        <div id="section-5" class="visible">
+            <strong>SECTION 5 :</strong> Vos Idées (toujours visible)
+        </div>
+    </div>
+
+    <div id="console" style="margin-top: 30px; padding: 15px; background: #f5f5f5; border: 1px solid #999; font-family: monospace; max-height: 200px; overflow-y: auto;">
+        <h3>Console de test :</h3>
+    </div>
+
+    <script>
+        const consoleDiv = document.getElementById('console');
+
+        function log(msg) {
+            consoleDiv.innerHTML += `<div>${msg}</div>`;
+            consoleDiv.scrollTop = consoleDiv.scrollHeight;
+        }
+
+        function applyRoleVisibility(role) {
+            const sec1 = document.getElementById('section-1');
+            const sec2 = document.getElementById('section-2');
+            const sec3 = document.getElementById('section-3');
+            const sec4 = document.getElementById('section-4');
+            const sec5 = document.getElementById('section-5');
+
+            if (!role) {
+                [sec1, sec2, sec3, sec4, sec5].forEach(s => {
+                    s.style.display = '';
+                    s.classList.add('visible');
+                    s.classList.remove('hidden');
+                });
+                return;
+            }
+
+            if (role === 'Direction/Administration') {
+                if (sec1) { sec1.style.display = ''; sec1.classList.add('visible'); sec1.classList.remove('hidden'); }
+                if (sec2) { sec2.style.display = ''; sec2.classList.add('visible'); sec2.classList.remove('hidden'); }
+                if (sec3) { sec3.style.display = ''; sec3.classList.add('visible'); sec3.classList.remove('hidden'); }
+                if (sec4) { sec4.style.display = ''; sec4.classList.add('visible'); sec4.classList.remove('hidden'); }
+                if (sec5) { sec5.style.display = ''; sec5.classList.add('visible'); sec5.classList.remove('hidden'); }
+            } else if (role === 'Technicien/Ouvrier') {
+                if (sec1) { sec1.style.display = ''; sec1.classList.add('visible'); sec1.classList.remove('hidden'); }
+                if (sec2) { sec2.style.display = 'none'; sec2.classList.remove('visible'); sec2.classList.add('hidden'); }
+                if (sec3) { sec3.style.display = ''; sec3.classList.add('visible'); sec3.classList.remove('hidden'); }
+                if (sec4) { sec4.style.display = ''; sec4.classList.add('visible'); sec4.classList.remove('hidden'); }
+                if (sec5) { sec5.style.display = ''; sec5.classList.add('visible'); sec5.classList.remove('hidden'); }
+            }
+        }
+
+        document.querySelectorAll('input[name="q0_fonction"]').forEach(radio => {
+            radio.addEventListener('change', function() {
+                log(`✓ Rôle sélectionné : <strong>${this.value}</strong>`);
+                applyRoleVisibility(this.value);
+                
+                // Afficher l'état des sections
+                ['section-1', 'section-2', 'section-3', 'section-4', 'section-5'].forEach(sId => {
+                    const el = document.getElementById(sId);
+                    const status = el.style.display === 'none' ? '❌ MASQUÉ' : '✅ VISIBLE';
+                    log(`  ${sId}: ${status}`);
+                });
+            });
+        });
+
+        log('Test initialisé. Sélectionnez un rôle ci-dessus.');
+    </script>
+</body>
+</html>

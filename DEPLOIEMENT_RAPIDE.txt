@@ -1,0 +1,137 @@
+════════════════════════════════════════════════════════════
+               ✨ DÉPLOIEMENT EN 5 ÉTAPES ✨
+════════════════════════════════════════════════════════════
+
+┌─ ÉTAPE 1 ─────────────────────────────────────────────────┐
+│                 CRÉER COMPTE GITHUB (2 min)               │
+├─────────────────────────────────────────────────────────────┤
+│                                                             │
+│  1. https://github.com/signup                             │
+│  2. Entrez: Email, Mot de passe, Nom d'utilisateur       │
+│  3. Confirmez votre email                                  │
+│                                                             │
+│  ✅ Compte prêt!                                            │
+│                                                             │
+└─────────────────────────────────────────────────────────────┘
+
+
+┌─ ÉTAPE 2 ─────────────────────────────────────────────────┐
+│            CRÉER REPOSITORY GITHUB (2 min)                │
+├─────────────────────────────────────────────────────────────┤
+│                                                             │
+│  1. Cliquez "+" en haut à droite                           │
+│  2. "New repository"                                        │
+│  3. Remplissez:                                            │
+│     • Name: audit-fibro-com                               │
+│     • Visibility: PUBLIC ⭕                                │
+│     • ✅ Initialize with README                            │
+│  4. "Create repository"                                     │
+│                                                             │
+│  ✅ Repository créé!                                        │
+│                                                             │
+└─────────────────────────────────────────────────────────────┘
+
+
+┌─ ÉTAPE 3 ─────────────────────────────────────────────────┐
+│           UPLOADER 5 FICHIERS (1 min)                      │
+├─────────────────────────────────────────────────────────────┤
+│                                                             │
+│  1. Cliquez "Add file" → "Upload files"                    │
+│  2. Uploadez:                                              │
+│     ✓ index.html                                           │
+│     ✓ .gitignore                                           │
+│     ✓ netlify.toml                                         │
+│     ✓ vercel.json                                          │
+│     ✓ README.md                                            │
+│  3. Message: "Initial commit"                              │
+│  4. "Commit changes"                                        │
+│                                                             │
+│  ✅ Fichiers uploadés!                                      │
+│                                                             │
+└─────────────────────────────────────────────────────────────┘
+
+
+┌─ ÉTAPE 4 ─────────────────────────────────────────────────┐
+│          ACTIVER GITHUB PAGES (1 min)                      │
+├─────────────────────────────────────────────────────────────┤
+│                                                             │
+│  1. Settings (engrenage en haut à droite)                  │
+│  2. Pages (menu de gauche)                                 │
+│  3. Source:                                                │
+│     Branch: main                                           │
+│     Folder: / (root)                                       │
+│  4. Save                                                    │
+│                                                             │
+│  ✅ Pages activées!                                         │
+│                                                             │
+└─────────────────────────────────────────────────────────────┘
+
+
+┌─ ÉTAPE 5 ─────────────────────────────────────────────────┐
+│           ATTENDRE 1-2 MINUTES ⏳                          │
+├─────────────────────────────────────────────────────────────┤
+│                                                             │
+│  GitHub configure votre site...                            │
+│  Patientez 1-2 minutes maximum.                            │
+│                                                             │
+│  ✅ Site LIVE!                                             │
+│                                                             │
+└─────────────────────────────────────────────────────────────┘
+
+
+════════════════════════════════════════════════════════════
+                        RÉSULTAT FINAL
+════════════════════════════════════════════════════════════
+
+🌐 VOTRE SITE EST EN LIGNE À:
+
+   https://username.github.io/audit-fibro-com/
+
+   Remplacez "username" par votre nom d'utilisateur GitHub
+
+   EXEMPLE:
+   https://godwin-fibro.github.io/audit-fibro-com/
+
+
+════════════════════════════════════════════════════════════
+                    CE QUI SE PASSE ENSUITE
+════════════════════════════════════════════════════════════
+
+1. 🌍 Partagez le lien avec vos collègues
+
+2. 👥 Ils remplissent le formulaire directement
+
+3. 📧 L'email est capturé automatiquement
+
+4. 💾 Les données vont dans Supabase
+
+5. 📊 Vous voyez toutes les réponses en temps réel
+
+
+════════════════════════════════════════════════════════════
+                        VOIR LES DONNÉES
+════════════════════════════════════════════════════════════
+
+1. https://app.supabase.com
+2. Connectez-vous
+3. Sélectionnez votre projet
+4. Table "audit_communication"
+5. Voyez tous les emails et réponses! ✅
+
+
+════════════════════════════════════════════════════════════
+                      🎉 BRAVO! 🎉
+════════════════════════════════════════════════════════════
+
+Votre formulaire d'audit est maintenant:
+
+✅ EN LIGNE           (accessible 24/7)
+✅ SÉCURISÉ          (HTTPS automatique)
+✅ GRATUIT           (pas de frais)
+✅ OPÉRATIONNEL      (prêt à collecter)
+✅ AVEC EMAILS       (capturés automatiquement)
+
+Vous avez réussi! 🚀
+
+
+════════════════════════════════════════════════════════════

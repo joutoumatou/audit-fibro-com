@@ -1,0 +1,162 @@
+===============================================
+🚀 OPTIONS D'HÉBERGEMENT GRATUIT POUR LE FORMULAIRE
+===============================================
+
+📌 OPTION 1: GITHUB PAGES (Recommandé - Le plus simple)
+===============================================
+✅ Avantages:
+- Hébergement GRATUIT et illimité
+- Domaine gratuit: votreusername.github.io
+- HTTPS automatique
+- Intégration Git facile
+- Parfait pour les fichiers statiques (HTML, CSS, JS)
+
+🔧 Steps:
+1. Créer un compte GitHub (gratuit)
+2. Créer un repo: "formulaire-audit"
+3. Uploader votre fichier HTML
+4. Activer GitHub Pages (Settings > Pages)
+5. Votre formulaire sera accessible à: https://votreusername.github.io/formulaire-audit/Nouveau%20document%20texte.HTML
+
+💾 Pour la base de données: Utiliser Supabase (déjà configuré - GRATUIT jusqu'à 500MB)
+
+---
+
+📌 OPTION 2: NETLIFY (Alternative facile)
+===============================================
+✅ Avantages:
+- Hébergement GRATUIT
+- Domaine gratuit automatique
+- HTTPS inclus
+- Déploiement en 1 clic
+
+🔧 Steps:
+1. Aller sur netlify.com
+2. S'inscrire avec GitHub
+3. Connecter votre repo GitHub
+4. Deploy automatique
+
+---
+
+📌 OPTION 3: VERCEL
+===============================================
+✅ Avantages:
+- Hébergement GRATUIT
+- Performance optimisée
+- HTTPS automatique
+- Déploiement ultra-rapide
+
+---
+
+📌 OPTION 4: FIREBASE HOSTING (Google)
+===============================================
+✅ Avantages:
+- GRATUIT (jusqu'à 1GB/mois)
+- HTTPS automatique
+- CDN mondial
+- Intégration Google
+
+---
+
+📌 OPTION 5: RENDER / RAILWAY
+===============================================
+✅ Avantages:
+- GRATUIT (avec certaines limitations)
+- Bon pour Node.js si vous voulez un backend
+
+---
+
+⭐ MA RECOMMANDATION: GITHUB PAGES + SUPABASE
+===============================================
+
+Pourquoi:
+✓ Complètement GRATUIT
+✓ Pas de limite de data
+✓ Simple à maintenir
+✓ Contrôle total du code
+✓ Supabase stocke les données gratuitement (500MB)
+✓ Performance excellente
+
+Coûts:
+- GitHub Pages: 0€
+- Supabase: 0€ (plan gratuit)
+- Domaine personnalisé: 10-15€/an (optionnel)
+
+---
+
+🎯 PLAN D'ACTION POUR GITHUB PAGES
+===============================================
+
+1. Créer un compte GitHub
+   - Aller sur github.com/signup
+
+2. Créer un nouveau repository
+   - Nom: "audit-fibro-com" (ou autre)
+   - Rendre public (Public)
+   - ✅ Initialiser avec README
+
+3. Uploader vos fichiers
+   - Cliquer "Add file" > "Upload files"
+   - Sélectionner: "Nouveau document texte.HTML"
+   - Commit
+
+4. Activer GitHub Pages
+   - Settings > Pages
+   - Source: "Deploy from a branch"
+   - Branch: "main"
+   - Folder: "/ (root)"
+   - Save
+
+5. Attendre 1-2 minutes
+   - Votre site sera en ligne à: https://votreusername.github.io/audit-fibro-com/
+
+6. Partager le lien
+   - Vous pouvez partager directement
+   - Ou acheter un domaine personnalisé (15€/an)
+
+---
+
+🔒 SÉCURITÉ & DONNÉES
+===============================================
+
+Vos données Supabase sont SÉCURISÉES:
+✓ Chiffrement SSL/TLS
+✓ Vos credentials sont dans le code (ATTENTION: clé anon seulement)
+✓ RLS (Row Level Security) activé
+✓ Sauvegarde automatique
+
+Pour plus de sécurité sur Supabase:
+- Activer "Enable Row Level Security"
+- Limiter les colonnes accessibles
+- Ajouter des politiques d'accès
+
+---
+
+📱 DOMAINE PERSONNALISÉ (Optionnel)
+===============================================
+
+Si vous voulez: audit.fibro-com.com
+
+Options gratuites:
+- Freenom.com (domaines gratuits)
+- .tk, .ml, .ga (gratuits mais instables)
+
+Recommandé:
+- Godaddy: 10€/an
+- Namecheap: 8€/an
+- Ovh: 5€/an
+
+Puis pointer vers GitHub Pages via DNS
+
+---
+
+❓ QUESTIONS?
+===============================================
+
+Vous avez besoin d'aide pour:
+1. Créer le repo GitHub?
+2. Uploader les fichiers?
+3. Configurer un domaine personnalisé?
+4. Sécuriser davantage les données?
+
+Je peux vous aider! 🚀

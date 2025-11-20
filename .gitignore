@@ -1,0 +1,41 @@
+# Variables d'environnement (Ne pas commit!)
+.env
+.env.local
+.env.*.local
+
+# Dépendances
+node_modules/
+package-lock.json
+yarn.lock
+
+# Fichiers temporaires
+*.log
+*.tmp
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+.gitkeep
+
+# Build
+dist/
+build/
+.cache/
+
+# Server
+server.py
+*.pyc
+__pycache__/
+
+# Backups
+*.bak
+*.backup

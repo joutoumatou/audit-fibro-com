@@ -1,0 +1,188 @@
+📂 ORGANISATION DES FICHIERS
+=============================
+
+🎯 À LIRE D'ABORD (Dans cet ordre):
+───────────────────────────────────
+
+1. 0_LIRE_MOI.txt              ← COMMENCEZ ICI!
+2. GUIDE_DEPLOIEMENT.md        ← Guide complet
+3. FILES_FOR_GITHUB.txt        ← Quoi uploader
+
+───────────────────────────────────
+
+📁 FICHIERS À UPLOADER:
+───────────────────────────────────
+
+OBLIGATOIRES (5 fichiers):
+  ✓ index.html
+  ✓ .gitignore
+  ✓ netlify.toml
+  ✓ vercel.json
+  ✓ README.md
+
+RECOMMANDÉS (2 fichiers):
+  + GUIDE_DEPLOIEMENT.md
+  + START_HERE.txt
+
+OPTIONNELS (2 fichiers):
+  ~ SQL_UPDATE.sql
+  ~ SQL_MIGRATION.sql
+
+───────────────────────────────────
+
+📁 FICHIERS LOCAUX (NE PAS UPLOADER):
+───────────────────────────────────
+
+  ✗ Nouveau document texte.HTML   (ancien)
+  ✗ test_visibilite.html          (test)
+  ✗ server.py                     (local)
+  ✗ HEBERGEMENT_GRATUIT.txt       (info locale)
+  ✗ PRET_A_DEPLOYER.txt           (info locale)
+  ✗ 0_LIRE_MOI.txt                (info locale)
+  ✗ FILES_FOR_GITHUB.txt          (info locale)
+
+───────────────────────────────────
+
+📚 DOCUMENTATION:
+───────────────────────────────────
+
+START_HERE.txt
+  → Instructions rapides
+  → Checklist finale
+
+GUIDE_DEPLOIEMENT.md
+  → Guide détaillé COMPLET
+  → Étape par étape
+  → Troubleshooting
+
+HEBERGEMENT_GRATUIT.txt
+  → Comparaison options
+  → Avantages/inconvénients
+
+PRET_A_DEPLOYER.txt
+  → Résumé des étapes
+  → Ce que vous avez
+
+0_LIRE_MOI.txt
+  → Architecture visuelle
+  → Plan de déploiement
+
+───────────────────────────────────
+
+🗄️ SQL & DATABASE:
+───────────────────────────────────
+
+SQL_UPDATE.sql
+  → Ajouter colonnes à table existante
+  → Créer vues
+  → Créer functions
+
+SQL_MIGRATION.sql
+  → Alternatif complet
+  → Si table n'existe pas
+
+⚠️ À exécuter manuellement dans Supabase!
+
+───────────────────────────────────
+
+⚙️ CONFIGURATION:
+───────────────────────────────────
+
+netlify.toml
+  → Config pour Netlify
+  → Inclus par défaut
+
+vercel.json
+  → Config pour Vercel
+  → Inclus par défaut
+
+.gitignore
+  → Fichiers à ignorer Git
+  → Sécurité
+
+───────────────────────────────────
+
+💻 DÉVELOPPEMENT LOCAL:
+───────────────────────────────────
+
+server.py
+  → Serveur Python local
+  → Test formulaire localement
+  → Usage: python server.py
+
+Nouveau document texte.HTML
+  → Ancien fichier (original)
+  → Pour référence
+  → À supprimer si vous voulez
+
+test_visibilite.html
+  → Fichier de test
+  → À supprimer
+
+───────────────────────────────────
+
+✅ FICHIER PRINCIPAL:
+───────────────────────────────────
+
+index.html (1053 lignes)
+  ✓ Formulaire complet
+  ✓ CSS intégré
+  ✓ JavaScript intégré
+  ✓ Supabase intégré
+  ✓ Email recovery intégré
+  ✓ Prêt à déployer
+
+───────────────────────────────────
+
+🎯 FLUX DE TRAVAIL:
+───────────────────────────────────
+
+1. Lire 0_LIRE_MOI.txt
+   ↓
+2. Lire GUIDE_DEPLOIEMENT.md
+   ↓
+3. Créer compte GitHub
+   ↓
+4. Créer repository
+   ↓
+5. Uploader 5 fichiers essentiels
+   ↓
+6. Activer Pages
+   ↓
+7. Attendre 1-2 min
+   ↓
+8. ✅ SITE EN LIGNE!
+
+───────────────────────────────────
+
+📊 RÉSUMÉ DES FICHIERS:
+───────────────────────────────────
+
+Total: 16 fichiers
+  • 4 fichiers de code (.html, .toml, .json, .py)
+  • 6 fichiers de documentation (.txt, .md)
+  • 2 fichiers de configuration (.gitignore)
+  • 2 fichiers SQL (.sql)
+  • 2 fichiers de test (à supprimer)
+
+───────────────────────────────────
+
+💡 CONSEIL:
+───────────────────────────────────
+
+Gardez ce dossier complet pour:
+  ✓ Futures mises à jour
+  ✓ Backups
+  ✓ Versioning avec Git
+  ✓ Tests locaux
+
+Vous pouvez cloner le repo GitHub
+pour garder le code synchronisé.
+
+───────────────────────────────────
+
+🚀 VOUS ÊTES PRÊT!
+
+Commencez par: 0_LIRE_MOI.txt
+
+═══════════════════════════════════
