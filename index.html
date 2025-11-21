@@ -304,6 +304,10 @@
             font-weight: 500;
             cursor: pointer;
             transition: all 0.2s;
+            touch-action: manipulation;
+            -webkit-user-select: none;
+            user-select: none;
+            -webkit-tap-highlight-color: transparent;
         }
 
         .submit-btn:hover {
@@ -312,6 +316,11 @@
 
         .submit-btn:active {
             transform: scale(0.98);
+        }
+
+        .submit-btn:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
         }
 
         .info-box {
@@ -461,6 +470,25 @@
 
             .scale-btn {
                 font-size: 12px;
+            }
+
+            .submit-btn {
+                padding: 18px 15px;
+                font-size: 16px;
+                min-height: 50px;
+                margin-top: 10px;
+            }
+
+            /* Améliorer la cliquabilité sur mobile */
+            input[type="checkbox"], input[type="radio"] {
+                width: 20px;
+                height: 20px;
+                min-width: 20px;
+                min-height: 20px;
+            }
+
+            .checkbox-item, .radio-item {
+                padding: 15px;
             }
         }
     </style>
@@ -935,6 +963,10 @@
         window.addEventListener('DOMContentLoaded', function() {
             document.getElementById('auditForm').addEventListener('submit', async function(e) {
                 e.preventDefault();
+                
+                // Empêcher les doubles soumissions
+                const submitBtn = document.querySelector('.submit-btn');
+                if (submitBtn.disabled) return;
 
                 // Vérifier que les échelles sont remplies
                 if (!document.getElementById('q2_value').value) {
@@ -947,57 +979,64 @@
                 }
 
                 // Désactiver le bouton pendant l'envoi
-                const submitBtn = document.querySelector('.submit-btn');
                 const originalText = submitBtn.textContent;
                 submitBtn.disabled = true;
                 submitBtn.textContent = '⏳ ENVOI EN COURS...';
-
-                // Collecter les données du formulaire
-                const formData = new FormData(this);
-                
-                // Q1 - Cases à cocher
-                const q1Values = [];
-                document.querySelectorAll('input[name="q1"]:checked').forEach(cb => {
-                    if (cb.value === 'Autre') {
-                        const autreText = document.getElementById('q1_autre_text').value;
-                        q1Values.push('Autre: ' + autreText);
-                    } else {
-                        q1Values.push(cb.value);
-                    }
-                });
-
-                // Récupérer l'IP client
-                const clientIP = await getClientIP();
-
-                // Récupérer les infos du navigateur/appareil
-                const deviceInfo = getDeviceInfo();
-
-                // Préparer les données pour Supabase
-                const responseData = {
-                    email_utilisateur: userEmail || null,
-                    ip_address: clientIP,
-                    device_info: JSON.stringify(deviceInfo),
-                    q0_fonction: formData.get('q0_fonction'),
-                    q1_canaux: q1Values.join(', '),
-                    q2_acces_info: parseInt(formData.get('q2')),
-                    q3_quantite_info: formData.get('q3'),
-                    q4_strategie: formData.get('q4'),
-                    q5_transparence: parseInt(formData.get('q5')),
-                    q6_manager_transmission: formData.get('q6'),
-                    q7_aisance_manager: formData.get('q7'),
-                    q8_contact_idees: formData.get('q8'),
-                    q9_comm_services: formData.get('q9'),
-                    q10_changement: formData.get('q10') || null,
-                    q11_suggestions: formData.get('q11') || null,
-                    q12_remarque_libre: formData.get('q12') || null,
-                    soumis_le: new Date().toISOString()
-                };
+                submitBtn.style.opacity = '0.6';
+                submitBtn.style.cursor = 'not-allowed';
 
                 try {
-                    // Enregistrer dans Supabase
-                    const { data, error } = await supabase
+                    // Collecter les données du formulaire
+                    const formData = new FormData(this);
+                    
+                    // Q1 - Cases à cocher
+                    const q1Values = [];
+                    document.querySelectorAll('input[name="q1"]:checked').forEach(cb => {
+                        if (cb.value === 'Autre') {
+                            const autreText = document.getElementById('q1_autre_text').value;
+                            q1Values.push('Autre: ' + autreText);
+                        } else {
+                            q1Values.push(cb.value);
+                        }
+                    });
+
+                    // Récupérer l'IP client
+                    const clientIP = await getClientIP();
+
+                    // Récupérer les infos du navigateur/appareil
+                    const deviceInfo = getDeviceInfo();
+
+                    // Préparer les données pour Supabase
+                    const responseData = {
+                        email_utilisateur: userEmail || null,
+                        ip_address: clientIP,
+                        device_info: JSON.stringify(deviceInfo),
+                        q0_fonction: formData.get('q0_fonction'),
+                        q1_canaux: q1Values.join(', '),
+                        q2_acces_info: parseInt(formData.get('q2')),
+                        q3_quantite_info: formData.get('q3'),
+                        q4_strategie: formData.get('q4'),
+                        q5_transparence: parseInt(formData.get('q5')),
+                        q6_manager_transmission: formData.get('q6'),
+                        q7_aisance_manager: formData.get('q7'),
+                        q8_contact_idees: formData.get('q8'),
+                        q9_comm_services: formData.get('q9'),
+                        q10_changement: formData.get('q10') || null,
+                        q11_suggestions: formData.get('q11') || null,
+                        q12_remarque_libre: formData.get('q12') || null,
+                        soumis_le: new Date().toISOString()
+                    };
+
+                    // Enregistrer dans Supabase avec timeout
+                    const timeoutPromise = new Promise((_, reject) => 
+                        setTimeout(() => reject(new Error('Timeout: Service trop lent')), 30000)
+                    );
+                    
+                    const submitPromise = supabase
                         .from('audit_communication')
                         .insert([responseData]);
+
+                    const { data, error } = await Promise.race([submitPromise, timeoutPromise]);
 
                     if (error) throw error;
 
@@ -1008,16 +1047,17 @@
                     document.getElementById('auditForm').reset();
                     document.querySelectorAll('.scale-btn').forEach(btn => btn.classList.remove('selected'));
                     document.getElementById('q1_autre_text').style.display = 'none';
-                    // Réinitialiser visibilité selon aucun rôle sélectionné (montrer tout)
                     applyRoleVisibility(null);
                     
                 } catch (error) {
                     console.error('Erreur Supabase:', error);
-                    alert('❌ Une erreur est survenue lors de l\'enregistrement. Veuillez réessayer.');
+                    alert('❌ Une erreur est survenue lors de l\'enregistrement. Veuillez réessayer.\n\nDétails: ' + error.message);
                 } finally {
                     // Réactiver le bouton
                     submitBtn.disabled = false;
                     submitBtn.textContent = originalText;
+                    submitBtn.style.opacity = '1';
+                    submitBtn.style.cursor = 'pointer';
                 }
             });
         });
