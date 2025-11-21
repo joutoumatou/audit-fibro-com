@@ -988,7 +988,7 @@
                 try {
                     // Collecter les données du formulaire
                     const formData = new FormData(this);
-                    
+
                     // Q1 - Cases à cocher
                     const q1Values = [];
                     document.querySelectorAll('input[name="q1"]:checked').forEach(cb => {
@@ -1027,20 +1027,12 @@
                         soumis_le: new Date().toISOString()
                     };
 
-                    // Enregistrer dans Supabase avec timeout
-                    const timeoutPromise = new Promise((_, reject) => 
-                        setTimeout(() => reject(new Error('Timeout: Service trop lent')), 30000)
-                    );
-                    
-                    const submitPromise = supabase
+                    // Enregistrer dans Supabase - sans limite de temps
+                    const { data, error } = await supabase
                         .from('audit_communication')
                         .insert([responseData]);
 
-                    const { data, error } = await Promise.race([submitPromise, timeoutPromise]);
-
-                    if (error) throw error;
-
-                    // Succès - Afficher une fenêtre pop-up de félicitations
+                    if (error) throw error;                    // Succès - Afficher une fenêtre pop-up de félicitations
                     showSuccessModal();
                     
                     // Réinitialiser le formulaire
